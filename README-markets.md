@@ -1,0 +1,1 @@
+See [the Stage 2 report](specialist-markets.md) for three paired game markets across 14 fixtures. Prices are ESPN snapshots. Second-book access and ticket settlement remain unverified, so these forecasts cannot establish betting value.
